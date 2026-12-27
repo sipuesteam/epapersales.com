@@ -1,0 +1,78 @@
+# ePaperSales.com
+
+> Independent paper-products sales-knowledge bot and directory network. Not a store.
+> Not affiliated with the brands, manufacturers or distributors listed.
+> No invented prices, SKUs, stock or contracts. Verify current spec, count,
+> footage and pack size before quoting. Contact: domain@epapersales.com
+> Developed by: SIPUESCO.com (https://sipuesco.com)
+> Counts as of 2026-12-27.
+
+## What it is
+- ePaper Sales Expert: deterministic EN/ES consultative bot.
+- Sales knowledge, product knowledge and verified URL access across nine paper
+  categories: gift/packaging tissue, paper towels, bulk napkins, custom napkins,
+  dispensers, bathroom tissue, facial tissue, jumbo toilet paper, and seat
+  covers / RV / portable systems.
+- Knowledge & Directory sub-page: brand registry, six buying principles,
+  true unit-cost calculator, category knowledge, manufacturers, distributors, FAQs.
+
+## Verified counts (2026-12-27)
+- 9 category directories
+- 309 brand entries
+- 144 brands with verified official URLs; 165 labelled "no verified official URL"
+- 96 retailer/distributor links
+- 87 FAQs
+- 14 major manufacturers
+- 34 representative U.S. distributors (representative, NOT exhaustive;
+  market fragmented under NAICS 424130; no public census exists)
+
+## Category directories
+- https://buytissuepaper.com/ — Gift & Packaging Tissue
+- https://buypapertowels.com/ — Paper Towels
+- https://buypapernapkins.com/ — Bulk Napkins
+- https://buypapernapkin.com/ — Custom Napkins
+- https://buypaperdispenser.com/ — Paper Dispensers
+- https://buybathroomtissue.com/ — Bathroom Tissue
+- https://buyfacialtissue.com/ — Facial Tissue
+- https://buyjumbotoiletpaper.com/ — Jumbo Toilet Paper
+- https://buypapertoilet.com/ — Seat Covers · RV · Portable
+
+## Manufacturers (14)
+Georgia-Pacific GP PRO, Kimberly-Clark Professional, Sofidel America Papernet,
+Cascades PRO, Morcon Tissue Valay, Solaris Paper LoCor/Livi, Essity Tork,
+Domtar/Resolute Revo, Marcal Paper, CMPC Softys/Elite Professional,
+South Florida Tissue Paper Co., Texas Tissue Converting, Golden Gate Paper,
+APP Asia Pulp & Paper. Performance figures are manufacturer claims.
+Amazon/Walmart links are searches, not SKU pages. Proprietary dispenser
+refills are generally not interchangeable; confirm model/system code.
+
+## Distributors (34 representative)
+National Jan-San: Bunzl, Veritiv, Grainger, Imperial Dade, Brady Industries.
+Specialty: Central Sanitary Supply, American Paper & Twine, Oliver
+Distributing, Cole Supply, Brame Specialty, Cosgrove Partners, Jan-San
+Supply, Nichols Paper & Supply, Johnson Paper & Supply, Thornton Brothers.
+Regional examples: Ohio & Michigan Paper, Classic Packaging, Kyana Packaging,
+Coyle Strapping, MJ Earl, Mac Papers, Millcraft, E&L Tissue.
+Foodservice: Sysco, Acme Paper, American Paper & Plastics, Borax Paper,
+Central Paper, Cole Papers, EBP Supply, LagasseSweet.
+Direct-to-facility: PurePly Paper, Crown Plastic and Paper, AR Unlimited.
+Directories: Thomasnet, PaperIndex, FPI, NAICS 424130 directories, RevenueBase.
+No territory, pricing, stock or minimums are stated.
+
+## Buying principles
+1. Match the dispenser system first.
+2. Compare true unit cost (per 100 sheets/ft, per hand-dry).
+3. Watch shrinkflation; "Mega" is brand-defined.
+4. Read claims carefully: septic-safe is not RV rapid-dissolving; buffered
+   archival tissue is not for photos/metals; antimicrobial claims are regulated.
+5. Refills are not interchangeable (9" Jr vs 12" Sr, small-core, coreless,
+   hardwound, tall-fold vs interfold).
+6. Treat caveat brands carefully (closed/sold/disputed/unverified are flagged).
+
+## Languages and geography
+English and Spanish. United States, Florida-rooted; distributors are U.S.
+representative listings. No street address is published.
+
+## Contact
+- Sourcing/domain inquiries: domain@epapersales.com (price on inquiry)
+- Sitemap: https://epapersales.com/sitemap.xml
